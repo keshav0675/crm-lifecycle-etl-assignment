@@ -1,0 +1,11 @@
+priority,lead_id,first_name,last_name,email,phone,company,company_size,country,source,owner,stage,score,reason,clv,days_to_contract_end,flags,rule_id
+P4,L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,3000,India,Outbound,a.rao,Dormant,0,No engagement for 257 days (last: 2026-03-04).,,,phone_invalid_nulled,L4_dormant
+P4,L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,12,Germany,Paid Search,k.dsouza,Dormant,0,No engagement for 265 days (last: 2026-02-24).,,,,L4_dormant
+P4,L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,12,United Kingdom,Paid Search,s.ali,Dormant,0,No engagement for 215 days (last: 2026-04-15).,,,phone_invalid_nulled,L4_dormant
+P4,L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,+919814809280,Blue Health 52,400,United Arab Emirates,Partner,,Dormant,0,No engagement for 363 days (last: 2025-11-18).,,,,L4_dormant
+P4,L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,+919816232730,Apex Foods 61,650,United States,Outbound,m.chen,Dormant,0,No engagement for 323 days (last: 2025-12-28).,,,,L4_dormant
+P4,L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,+13835558433,Cedar Foods 42,650,United States,Referral,,Dormant,0,No engagement for 193 days (last: 2026-05-07).,,,,L4_dormant
+P4,L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,+17485551306,Nova Mobility 93,250,United States,Website,m.chen,Dormant,0,No engagement for 322 days (last: 2025-12-29).,,,,L4_dormant
+P4,L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,+919815935671,Bright Mobility 1,400,United Kingdom,Outbound,a.rao,Dormant,0,No engagement for 136 days (last: 2026-07-03).,,,,L4_dormant
+P4,L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,25,United States,Website,s.ali,Dormant,0,No engagement for 269 days (last: 2026-02-20).,,,phone_invalid_nulled,L4_dormant
+P4,L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,150,United States,Partner,k.dsouza,Dormant,0,No engagement for 345 days (last: 2025-12-06).,,,,L4_dormant

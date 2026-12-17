@@ -1,0 +1,64 @@
+{
+  "rules_version": "2026.1",
+  "windows": {
+    "renewal_window_days": 90,
+    "renewal_p1_days": 30,
+    "renewal_p2_days": 60,
+    "onboarding_days": 60,
+    "dormant_days": 90,
+    "lost_recent_days": 60,
+    "lapsed_recent_days": 90
+  },
+  "scoring": {
+    "weights": {
+      "demo_request": 30,
+      "meeting": 20,
+      "call": 12,
+      "form_submit": 10,
+      "web_visit": 2,
+      "email_open": 1
+    },
+    "type_caps": {
+      "web_visit": 10,
+      "email_open": 5
+    },
+    "recency": [
+      {"max_age_days": 30, "factor": 1.0},
+      {"max_age_days": 60, "factor": 0.7},
+      {"max_age_days": 90, "factor": 0.4},
+      {"max_age_days": 100000, "factor": 0.1}
+    ],
+    "max_score": 100
+  },
+  "thresholds": {
+    "mql_score": 25,
+    "sql_score": 60,
+    "sql_hot_score": 80,
+    "hot_signal_days": 14,
+    "hot_signal_types": ["demo_request", "meeting"],
+    "status_qualified_counts_as_sql": true
+  },
+  "routing": {
+    "enterprise_company_size": 1000,
+    "enterprise_deal_amount": 50000,
+    "high_value_clv": 50000
+  },
+  "stages": {
+    "Subscriber":      {"team": "Marketing Nurture",             "rank": 1, "sql_or_better": false},
+    "Disqualified":    {"team": "Marketing Nurture",             "rank": 0, "sql_or_better": false},
+    "Dormant":         {"team": "Reactivation",                  "rank": 1, "sql_or_better": false},
+    "MQL":             {"team": "Inside Sales",                  "rank": 2, "sql_or_better": false},
+    "SQL":             {"team": "Inside Sales",                  "rank": 3, "sql_or_better": true},
+    "Opportunity":     {"team": "Inside Sales",                  "rank": 4, "sql_or_better": true},
+    "Lost":            {"team": "Win-back",                      "rank": 0, "sql_or_better": false},
+    "Onboarding":      {"team": "Customer Success (Onboarding)", "rank": 5, "sql_or_better": true},
+    "Active Customer": {"team": "Account Management",            "rank": 5, "sql_or_better": true},
+    "Renewal Due":     {"team": "Renewals",                      "rank": 5, "sql_or_better": true},
+    "At Risk":         {"team": "Service",                       "rank": 5, "sql_or_better": true},
+    "Lapsed Customer": {"team": "Win-back",                      "rank": 5, "sql_or_better": true}
+  },
+  "all_teams": [
+    "Inside Sales", "Enterprise Sales", "Customer Success (Onboarding)", "Service",
+    "Renewals", "Win-back", "Account Management", "Marketing Nurture", "Reactivation"
+  ]
+}

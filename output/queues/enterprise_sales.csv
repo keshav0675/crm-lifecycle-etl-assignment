@@ -1,0 +1,16 @@
+priority,lead_id,first_name,last_name,email,phone,company,company_size,country,source,owner,stage,score,reason,clv,days_to_contract_end,flags,rule_id
+P1,L0040,Kabir,Singh,kabir.singh@blue-foods-7.example.com,,Blue Foods 7,400,United States,Website,a.rao,Opportunity,83,"Open opportunity P00021 in Negotiation, $65,000, expected close 2027-02-06.",,,phone_invalid_nulled,L1_open_opportunity
+P1,L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,,Cedar Finance 12,3000,India,Referral,a.rao,SQL,83,Sales-qualified: score 83 >= 60; demo/meeting in last 14 days.,,,phone_invalid_nulled,L5_sql
+P1,L0018,Dev,Costa,dev.costa@nova-mobility-80.example.com,+19575552625,Nova Mobility 80,12,India,Webinar,k.dsouza,Opportunity,80,"Open opportunity P00006 in Negotiation, $65,000, expected close 2027-02-23.",,,,L1_open_opportunity
+P1,L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,+19855554813,Nova Logistics 61,1200,United States,Referral,k.dsouza,SQL,80,Sales-qualified: score 80 >= 60; demo/meeting in last 14 days.,,,,L5_sql
+P1,L0153,Omar,Walker,omar.walker@bright-works-89.example.com,+919822799546,Bright Works 89,3000,United Kingdom,Website,m.chen,SQL,76,Sales-qualified: score 76 >= 60; demo/meeting in last 14 days.,,,,L5_sql
+P1,L0197,Liam,Brown,liam.brown@orbit-health-11.example.com,+919833999716,Orbit Health 11,400,India,Paid Search,k.dsouza,Opportunity,76,"Open opportunity P00081 in Negotiation, $90,000, expected close 2027-01-12.",,,,L1_open_opportunity
+P1,L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,,Nova Works 94,1200,United States,Paid Search,k.dsouza,SQL,67,Sales-qualified: score 67 >= 60; demo/meeting in last 14 days.,,,phone_invalid_nulled,L5_sql
+P1,L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,+17975551067,Nova Mobility 85,3000,United States,Outbound,,Opportunity,59,"Open opportunity P00094 in Negotiation, $30,000, expected close 2027-02-15.",,,,L1_open_opportunity
+P2,L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,1200,Germany,Outbound,,SQL,76,Sales-qualified: score 76 >= 60.,,,,L5_sql
+P2,L0104,Dev,Sharma,dev.sharma@bright-retail-26.example.com,+919843486016,Bright Retail 26,12,United States,Referral,s.ali,Opportunity,70,"Open opportunity P00046 in Qualification, $90,000, expected close 2026-12-29.",,,,L1_open_opportunity
+P3,L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,+16325551606,Nova Works 63,1200,India,Referral,m.chen,Opportunity,72,"Open opportunity P00089 in Qualification, $48,000, expected close 2027-03-03.",,,,L1_open_opportunity
+P3,L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,+919828687800,Zen Foods 22,3000,United States,Trade Show,k.dsouza,MQL,36,"Marketing-qualified: score 36 >= 25, below SQL threshold 60.",,,,L6_mql
+P3,L0157,Omar,Brown,omar.brown@pioneer-retail-27.example.com,,Pioneer Retail 27,1200,India,Paid Search,,MQL,34,"Marketing-qualified: score 34 >= 25, below SQL threshold 60.",,,phone_invalid_nulled,L6_mql
+P3,L0085,Emma,Costa,emma.costa@cedar-health-82.example.com,,Cedar Health 82,1200,Germany,Webinar,,MQL,31,"Marketing-qualified: score 31 >= 25, below SQL threshold 60.",,,,L6_mql
+P3,L0143,Hana,Das,hana.das@zen-foods-68.example.com,+15555558891,Zen Foods 68,1200,United States,Referral,m.chen,MQL,29,"Marketing-qualified: score 29 >= 25, below SQL threshold 60.",,,,L6_mql
